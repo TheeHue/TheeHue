@@ -4,8 +4,8 @@ I'm a Software Engineering student at the University of Illinois Chicago, expect
 
 ## Project Table of Contents
 
-| Project              |  Description                                                                 |         Skills Used |
-
+| Project | Description | Skills Used |
+|---|---|---|
 | Shelly-Battle-Bot | Battle bot project for a college competition involving robot design and control. | Arduino, C/C++, Hardware |
 | Dorm Cost Calculator | Multi-function calculator that estimates dorm costs from user input. | C++, Input Validation |
 | Basic AI Bot | Simple AI bot project used to explore AI concepts and business applications. | Python, AI Concepts |
